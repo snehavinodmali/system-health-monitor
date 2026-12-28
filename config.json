@@ -1,0 +1,7 @@
+{
+    "min_free_percent": 15,
+    "max_folder_mb": 500,
+    "folders_to_watch": [
+        "."
+    ]
+}
