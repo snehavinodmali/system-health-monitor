@@ -1,60 +1,111 @@
 
 # System Health Monitor
 
-A Python-based project that monitors disk space, folder size, and large files.
+A Python-based system monitoring tool that checks disk space, folder size, large files and website availability. It also generates reports and sends email alerts when a website is down.
 
 ## Features
 
 - Disk space monitoring
-- Folder size calculation
-- Find 5 largest files
+- Folder size monitoring
+- Top 5 largest files detection
+- Human-readable file sizes
+- File extension summary
 - OK, WARN and FAIL status
-- Coloured terminal output
-- Save results in history.json
-- Keep only the last 50 runs
-- Failure summary using --summary
+- Website uptime monitoring
+- Website response time measurement
+- Website status code detection
+- Automatic email alerts
+- CSV uptime reports
+- JSON history tracking
+- Failure summary
+- Average response time and uptime percentage
+- Configuration using JSON
 
 ## Technologies Used
 
 - Python
-- OS Module
-- Shutil Module
+- OOP (Object-Oriented Programming)
 - JSON
+- CSV
+- Requests
+- SMTP (Email Notifications)
 
 ## Project Structure
 
 ```text
-System-Health-Monitor/
+system-health-monitor/
 │
 ├── main.py
 ├── monitor.py
 ├── checks.py
 ├── config.py
 ├── config.json
-├── history.json
+├── website_check.py
+├── email_alert.py
+├── .gitignore
 └── README.md
 ```
 
-## How to Run
+## Installation
 
-1. Clone the repository.
-2. Open the project folder.
-3. Run:
+1. Clone the repository:
 
 ```bash
-python3 main.py
+git clone https://github.com/snehavinodmali/system-health-monitor.git
 ```
 
-## View Failure Summary
+2. Open the project folder:
 
 ```bash
-python3 main.py --summary
+cd system-health-monitor
 ```
 
-## Output
+3. Install dependencies:
 
-The project displays disk space, folder size, large files, and their health status.
+```bash
+pip install requests
+```
+
+## Run the Project
+
+```bash
+python main.py
+```
+
+Run failure summary:
+
+```bash
+python main.py --summary
+```
+
+Run website uptime summary:
+
+```bash
+python main.py --uptime
+```
+
+## Email Configuration
+
+Set the following environment variables before running the project:
+
+- SENDER_EMAIL
+- RECEIVER_EMAIL
+- EMAIL_APP_PASSWORD
+
+Never share or upload your Gmail App Password.
+
+## Reports
+
+The project generates:
+
+- `history.json` – Stores monitoring history.
+- `uptime.csv` – Stores website uptime records.
+- `health_log.txt` – Stores system health summaries.
 
 ## Author
 
 Sneha Mali
+
+## Project Goal
+
+To build a simple and useful Python-based monitoring tool that helps track system health and website availability automatically.
