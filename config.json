@@ -1,7 +1,16 @@
+
 {
     "min_free_percent": 15,
     "max_folder_mb": 500,
     "folders_to_watch": [
         "."
+    ],
+    "sites": [
+        "https://google.com",
+        "https://github.com",
+        "https://youtube.com",
+        "https://wikipedia.org",
+        "https://example.com",
+        "https://thiswebsitewillnotexist12345.com"
     ]
 }

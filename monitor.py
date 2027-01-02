@@ -130,15 +130,7 @@ def main():
 
     print("\n==========================================")
 
-    # Save summary in health_log.txt
-    with open("health_log.txt", "a") as f:
-        f.write(
-            f"{now} | Free Disk: {free_percent:.2f}% | "
-            f"Folder Size: {human_size(size)}\n"
-        )
-
-    print("\nReport saved in health_log.txt")
-
+    
 
 if __name__ == "__main__":
     main()
